@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=a47fba7b76a57ee739020a74691169e0431ec17c2e1e5e6db4483fa96f7bb806 -->
+<!-- phil-dev source-sha256=57e4f211aac72f9cf35c3603241516f949bfc5a94f9a4eb0144d7aea5c47cb12 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,22 @@
 Tous les changements notables de `tilttek/travel` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.0-alpha - 2026-12-26
+
+### Ajouté
+
+- `Itinerary` et `SharedStretch` : un itinéraire avec les lieux que joignent ses tronçons, et les tronçons que deux
+  itinéraires parcourent tous deux, quel que soit le sens de chacun.
+- `Map\MapPoint`, `Map\Track` et `Map\Detour` : un sentier dessiné sur une carte plate et inventée, où le quitter pour
+  atteindre un lieu comme une source, et les mètres que le détour ajoute.
+- `Map\WrappedMap`, `Map\Crossing` et `Map\Stroke` : le chemin le plus court entre deux lieux d'une carte dont les bords
+  est et ouest se rejoignent, dessiné en deux traits par le bord et gardé en un seul tronçon.
+- `Sea\Causeway` et `Sea\CausewayVisit` : une chaussée que chaque marée basse dégage, la dernière minute pour repartir et
+  les minutes à passer de l'autre côté.
+- `Sea\Drift`, `Sea\Current` et `Sea\DriftMark` : une épave portée par les courants, avec un repère daté à la fin de
+  chaque veille et sa place à toute minute entre les deux.
+- Une cible de fuzz, `geometry`.
 
 ## 0.1.0-alpha - 2026-12-11
 
